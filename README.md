@@ -123,7 +123,7 @@ private static string SignRequest(string method, Uri uri, string contentType, st
 }
 ```
 # C# example of the use
-
+            //using MOApiClient;
             const string baseUri = "https://api21.mobilomsorg.se";
             ApiClient client = new ApiClient(new Uri(baseUri))
             {
